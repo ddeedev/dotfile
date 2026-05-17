@@ -779,7 +779,7 @@ id = "D4C81C00-E3FA-49AB-8713-FC3231B27509"
 monitorDisplayId = 1
 monitorName = "Built-in Retina Display"
 windowLevel = "popup"
-xOffset = -160.0
+xOffset = -120.0
 yOffset = 40.0
 
 [[monitorOrientationOverrides]]
