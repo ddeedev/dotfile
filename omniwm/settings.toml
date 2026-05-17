@@ -779,7 +779,7 @@ id = "D4C81C00-E3FA-49AB-8713-FC3231B27509"
 monitorDisplayId = 1
 monitorName = "Built-in Retina Display"
 windowLevel = "popup"
-xOffset = -120.0
+xOffset = -160.0
 yOffset = 40.0
 
 [[monitorOrientationOverrides]]
@@ -869,6 +869,24 @@ displayName = "9"
 id = "8789C573-356D-4547-B784-5044411B6B9D"
 layoutType = "niri"
 name = "9"
+
+[workspaces.monitorAssignment]
+type = "secondary"
+
+[[workspaces]]
+displayName = "A"
+id = "7908FBE3-ADE2-4394-B1AD-E455889B78AA"
+layoutType = "niri"
+name = "10"
+
+[workspaces.monitorAssignment]
+type = "main"
+
+[[workspaces]]
+displayName = "B"
+id = "7ABA77DF-5503-4CC7-830D-53C6CBC2AB8C"
+layoutType = "niri"
+name = "11"
 
 [workspaces.monitorAssignment]
 type = "secondary"
