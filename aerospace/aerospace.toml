@@ -77,17 +77,17 @@ preset = 'qwerty'
 #                 See:
 #                 https://nikitabobko.github.io/AeroSpace/guide#assign-workspaces-to-monitors
 [workspace-to-monitor-force-assignment]
-1 = ['U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
-2 = ['U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
-3 = ['U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
-4 = ['U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
-5 = ['U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
-A = ['U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
-6 = ['LG FHD', '^built-in retina display$', 'secondary', 'main']
-7 = ['LG FHD', '^built-in retina display$', 'secondary', 'main']
-8 = ['LG FHD', '^built-in retina display$', 'secondary', 'main']
-9 = ['LG FHD', '^built-in retina display$', 'secondary', 'main']
-10 = ['LG FHD', '^built-in retina display$', 'secondary', 'main']
+1 = ['Mi monitor','U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
+2 = ['Mi monitor','U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
+3 = ['Mi monitor','U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
+4 = ['Mi monitor','U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
+5 = ['Mi monitor','U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
+A = ['Mi monitor','U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
+6 = ['LG FHD', 'EB210HQ', '^built-in retina display$', 'secondary', 'main']
+7 = ['LG FHD', 'EB210HQ', '^built-in retina display$', 'secondary', 'main']
+8 = ['LG FHD', 'EB210HQ', '^built-in retina display$', 'secondary', 'main']
+9 = ['LG FHD', 'EB210HQ', '^built-in retina display$', 'secondary', 'main']
+10 = ['LG FHD', 'EB210HQ', '^built-in retina display$', 'secondary', 'main']
 
 [gaps]
 inner.horizontal = 5

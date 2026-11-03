@@ -7,13 +7,13 @@ return {
       -- Highlight configuration
       highlights = {
         -- Line-level: accepts highlight group names or hex colors (e.g., "#2ea043")
-        line_insert = "DiffAdd", -- Line-level insertions
-        line_delete = "DiffDelete", -- Line-level deletions
+        line_insert = "#1e3a2b", -- Line-level insertions
+        line_delete = "#3a1e28", -- Line-level deletions
 
         -- Character-level: accepts highlight group names or hex colors
         -- If specified, these override char_brightness calculation
-        char_insert = nil, -- Character-level insertions (nil = auto-derive)
-        char_delete = nil, -- Character-level deletions (nil = auto-derive)
+        char_insert = "#3d6b4f", -- Character-level insertions (nil = auto-derive)
+        char_delete = "#6b3d4a", -- Character-level deletions (nil = auto-derive)
 
         -- Brightness multiplier (only used when char_insert/char_delete are nil)
         -- nil = auto-detect based on background (1.4 for dark, 0.92 for light)
