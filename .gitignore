@@ -25,4 +25,6 @@
 !omniwm/
 !omniwm/settings.toml
 
+tmux/archive/tmp/*
+
 .DS_Store
