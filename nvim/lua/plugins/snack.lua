@@ -16,5 +16,9 @@ return {
     scroll = { enabled = false },
     statuscolumn = { enabled = true },
     words = { enabled = true },
+
+    picker = { enabled = false },
+    explorer = { enabled = false },
+    -- scope = { enabled = false },
   },
 }

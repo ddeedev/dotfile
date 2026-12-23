@@ -19,3 +19,4 @@ vim.cmd([[let g:tmux_navigator_disable_when_zoomed = 1]])
 -- vim.opt.shiftwidth = 4
 -- vim.opt.softtabstop = 0
 -- vim.o.termguicolors = true
+vim.g.lazyvim_picker = "telescope"

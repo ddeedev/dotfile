@@ -8,9 +8,7 @@ config-version = 2
 # You can use it to add commands that run after AeroSpace startup.
 # Available commands : https://nikitabobko.github.io/AeroSpace/commands
 after-startup-command = [
-  'exec-and-forget open -a /Applications/Alacritty.app',
-  'exec-and-forget open -a /Applications/Arc.app',
-  'exec-and-forget borders active_color=0xff78C6B5 inactive_color=0xff494d64 width=5',
+  #  'exec-and-forget borders active_color=0xff78C6B5 inactive_color=0xff494d64 width=5',
 ]
 
 exec-on-workspace-change = []
@@ -77,12 +75,48 @@ preset = 'qwerty'
 #                 See:
 #                 https://nikitabobko.github.io/AeroSpace/guide#assign-workspaces-to-monitors
 [workspace-to-monitor-force-assignment]
-1 = ['Mi monitor','U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
-2 = ['Mi monitor','U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
-3 = ['Mi monitor','U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
-4 = ['Mi monitor','U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
-5 = ['Mi monitor','U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
-A = ['Mi monitor','U34G2G4R3', '^built-in retina display$', 'main', 'secondary']
+1 = [
+  'Mi monitor',
+  'U34G2G4R3',
+  '^built-in retina display$',
+  'main',
+  'secondary',
+]
+2 = [
+  'Mi monitor',
+  'U34G2G4R3',
+  '^built-in retina display$',
+  'main',
+  'secondary',
+]
+3 = [
+  'Mi monitor',
+  'U34G2G4R3',
+  '^built-in retina display$',
+  'main',
+  'secondary',
+]
+4 = [
+  'Mi monitor',
+  'U34G2G4R3',
+  '^built-in retina display$',
+  'main',
+  'secondary',
+]
+5 = [
+  'Mi monitor',
+  'U34G2G4R3',
+  '^built-in retina display$',
+  'main',
+  'secondary',
+]
+A = [
+  'Mi monitor',
+  'U34G2G4R3',
+  '^built-in retina display$',
+  'main',
+  'secondary',
+]
 6 = ['LG FHD', 'EB210HQ', '^built-in retina display$', 'secondary', 'main']
 7 = ['LG FHD', 'EB210HQ', '^built-in retina display$', 'secondary', 'main']
 8 = ['LG FHD', 'EB210HQ', '^built-in retina display$', 'secondary', 'main']
@@ -97,8 +131,13 @@ outer.bottom = 0
 outer.top = 0
 outer.right = 5
 
+# Cisco Secure Client popups aren't auto-detected as dialogs, force them to float
+[[on-window-detected]]
+if.app-id = 'com.cisco.secureclient.gui'
+run = 'layout floating'
+
 # 'main' binding mode declaration
-# See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
+# See: https://nikitabobko/AeroSpace/guide#binding-modes
 # 'main' binding mode must be always presented
 # Fallback value (if you omit the key): mode.main.binding = {}
 [mode.main.binding]
@@ -236,8 +275,9 @@ alt-shift-semicolon = 'mode service'
 
 ## MY CONFIG (@ddeedev)
 alt-shift-f = 'fullscreen'
-alt-b = 'exec-and-forget open -a /Applications/Arc.app'
-alt-t = 'exec-and-forget open -a /Applications/Alacritty.app'
+#alt-b = 'exec-and-forget open -a /Applications/Browser/Ardia.app/'
+#alt-t = 'exec-and-forget open -a /Applications/Alacritty.app'
+#alt-t = 'exec-and-forget open -a /Applications/Ghostty.app'
 
 # 'service' binding mode declaration.
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
