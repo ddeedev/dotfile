@@ -24,6 +24,8 @@
 !zellij/**
 !omniwm/
 !omniwm/settings.toml
+!ghostty/
+!ghostty/**
 
 tmux/archive/tmp/*
 

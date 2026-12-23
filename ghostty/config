@@ -1,0 +1,97 @@
+# ==============================================================================
+# Window & Display
+# ==============================================================================
+# Set background transparency (0.0 = completely transparent, 1.0 = opaque)
+background-opacity = 0.92
+# Disable background blur behind the transparent window
+background-blur = false
+# Hide macOS traffic-light buttons (close, minimize, fullscreen) while keeping the titlebar
+macos-window-buttons = hidden
+# Start the window maximized (works on Linux; has no effect on macOS)
+maximize = true
+# Left and right inner padding in points/pixels
+window-padding-x = 3
+# Top and bottom inner padding in points/pixels
+window-padding-y = 0
+# Treat both left and right Option keys on macOS as Alt/Meta
+macos-option-as-alt = true
+macos-titlebar-style = hidden
+
+# ==============================================================================
+# Colors (Primary)
+# ==============================================================================
+# Default terminal background color (Dracula dark gray-purple)
+background = #282a36
+# Default text foreground color
+foreground = #efefef
+# Uncomment below to set a custom cursor color
+# cursor-color = #bbbbbb
+
+# ==============================================================================
+# Colors (ANSI Palette: Normal 0-7)
+# ==============================================================================
+palette = 0=#000000
+palette = 1=#ff6666
+palette = 2=#50fa7b
+palette = 3=#f1fa8c
+palette = 4=#bd93f9
+palette = 5=#ff79c6
+palette = 6=#8be9fd
+palette = 7=#bbbbbb
+
+# ==============================================================================
+# Colors (ANSI Palette: Bright 8-15)
+# ==============================================================================
+palette = 8=#555555
+palette = 9=#ff6666
+palette = 10=#50fa7b
+palette = 11=#f1fa8c
+palette = 12=#bd93f9
+palette = 13=#ff79c6
+palette = 14=#8be9fd
+palette = 15=#ffffff
+
+# ==============================================================================
+# Cursor
+# ==============================================================================
+# Cursor shape: block, bar, underline, or block_hollow
+cursor-style = block
+# Disable cursor blinking
+cursor-style-blink = false
+
+# ==============================================================================
+# Typography & Font
+# ==============================================================================
+# Primary Nerd Font family for icons and monospace text
+font-family = MesloLGL Nerd Font Mono
+# Font size in points
+font-size = 12
+# Explicit font styles for regular, bold, italic, and bold-italic text
+font-style = Regular
+font-style-bold = Bold
+font-style-italic = Italic
+font-style-bold-italic = Bold Italic
+
+# ==============================================================================
+# Selection & Mouse
+# ==============================================================================
+# Automatically copy highlighted text to the system clipboard
+copy-on-select = clipboard
+# Hide the mouse pointer while typing
+mouse-hide-while-typing = true
+
+# ==============================================================================
+# Keybindings (macOS-style line & word navigation/deletion)
+# ==============================================================================
+# Cmd+Backspace -> Send Ctrl+U (delete from cursor to start of line)
+keybind = super+backspace=text:\x15
+# Option+Backspace -> Send Ctrl+W (delete word before cursor)
+keybind = alt+backspace=text:\x17
+# Cmd+Left -> Send Ctrl+A (jump cursor to beginning of line)
+keybind = super+left=text:\x01
+# Cmd+Right -> Send Ctrl+E (jump cursor to end of line)
+keybind = super+right=text:\x05
+# Option+Left -> Send Alt+b (move cursor backward one word)
+keybind = alt+left=text:\x1bb
+# Option+Right -> Send Alt+f (move cursor forward one word)
+keybind = alt+right=text:\x1bf
